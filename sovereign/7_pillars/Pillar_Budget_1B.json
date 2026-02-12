@@ -1,0 +1,14 @@
+{
+  "total_allotted": 1000000000,
+  "currency": "USD (Sovereign Equity)",
+  "allocations": {
+    "Land": 350000000,
+    "Healing": 200000000,
+    "Water": 150000000,
+    "Energy": 100000000,
+    "Food": 100000000,
+    "Housing": 50000000,
+    "Wisdom": 50000000
+  },
+  "deployment_window": "48 Hours"
+}

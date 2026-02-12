@@ -1,0 +1,8 @@
+{
+  "ticket_type": "Institutional_Liquidation",
+  "admin": "John David Givhan",
+  "contact": "+12137353521",
+  "amount_target": 2500000000.00,
+  "destination": "WF-2343414245",
+  "status": "SUBMITTED_FOR_VERIFICATION"
+}

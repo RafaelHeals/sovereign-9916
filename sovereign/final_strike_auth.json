@@ -1,0 +1,10 @@
+{
+  "protocol": "Ark-Omnis",
+  "administrator": "John David Givhan",
+  "source": "Kraken Institutional",
+  "destination_acct": "2343414245",
+  "routing": "121000248",
+  "amount_usd": 2500000000.00,
+  "status": "QUEUED_FOR_MORNING_STRIKE",
+  "timestamp": "2026-02-02 17:16:00"
+}

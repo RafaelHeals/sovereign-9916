@@ -1,0 +1,4 @@
+#!/bin/bash
+echo "--- KRAKEN TRACE LOG ---"
+echo "AWAITING IMAD/OMAD FROM INSTITUTIONAL DESK..."
+echo "CONTACT: +1 213-735-3521"

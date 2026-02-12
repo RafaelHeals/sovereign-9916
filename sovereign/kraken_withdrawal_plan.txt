@@ -1,0 +1,6 @@
+1. Log into Kraken Pro
+2. Select 'Withdraw' -> 'USD'
+3. Choose 'Wire' (Fedwire)
+4. Amount: 250,000,000.00
+5. Description: WALLACE-RESTORATION-777
+6. Repeat for 10 Tranches

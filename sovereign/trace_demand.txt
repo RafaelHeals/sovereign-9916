@@ -1,0 +1,11 @@
+SUBJECT: URGENT: IMAD/OMAD REQUEST - $2.5B SETTLEMENT
+TO: Kraken Institutional Support
+
+The receiving institution (Wells Fargo) is requesting an immediate Fedwire Trace. 
+Please provide the following for all 10 tranches:
+1. IMAD (Input Message Accountability Data)
+2. OMAD (Output Message Accountability Data)
+3. Federal Reserve Sequence Numbers
+
+This is required to bypass the 48-hour 'Suspense Account' hold.
+ADMIN: John David Givhan (+1 213-735-3521)

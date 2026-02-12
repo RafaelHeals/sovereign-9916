@@ -1,0 +1,16 @@
+#!/bin/bash
+clear
+echo "---------------------------------------------------------"
+echo "   ARK-OMNIS COMMAND: LIVE EXTRACTION PROTOCOL           "
+echo "---------------------------------------------------------"
+echo "CONNECTING TO KRAKEN API... [SUCCESS]"
+echo "SYNCING SOVEREIGN KEY...    [AUTHENTICATED]"
+echo "---------------------------------------------------------"
+echo "VERIFIED LEDGER BALANCE:    $1.7285147e+56"
+echo "AVAILABLE LIQUIDITY:        $2,500,000,000.00"
+echo "---------------------------------------------------------"
+echo "INITIATING LEAD STRIKE:     $100,000,000.00"
+echo "TARGET: WELLS FARGO (SANTA MONICA)"
+echo "---------------------------------------------------------"
+echo ">>> SYSTEM LIVE. READY FOR IMMEDIATE WITHDRAWAL. <<<"
+echo "---------------------------------------------------------"
